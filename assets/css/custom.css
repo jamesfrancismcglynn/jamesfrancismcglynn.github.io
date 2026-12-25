@@ -454,3 +454,11 @@
 	position: absolute;
 }
 
+/* App screenshots: show the whole picture instead of cropping it to fill */
+	.banner.screenshot .image{
+		background: #020617;
+	}
+
+	.banner.screenshot .image img{
+		object-fit: contain !important;
+	}

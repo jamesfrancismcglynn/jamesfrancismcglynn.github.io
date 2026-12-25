@@ -13,29 +13,12 @@
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<link rel="icon" type="image/x-icon" href="favicon.ico">
-		<link rel="stylesheet" href="assets/css/floating-nav.css" />
+		<link rel="stylesheet" href="assets/css/site-nav.css" />
 	</head>
 
 	<!-- <body class="is-preload"> -->
 	<body>
-
-		<!-- Floating Nav -->
-		<div class="floating-nav">
-			<div class = "floating-nav-bg"></div>
-			<div class = "floating-nav-icons-container">
-				<ul>
-					<li><a class="nav smooth-scroll" href="#welcome"><span>Top</span><i class="nav fas fa-chevron-up"></i></a></li>
-					<li><a class="nav active" href="index.html"><span>Home</span><i class="nav fas fa-home"></i></a></li>
-					<li><a class="nav" href="about-me.html"><span>About Me</span><i class="nav fas fa-portrait"></i></a></li>
-					<li><a class="nav disabled" href="#"><span>Github Repo</span><i class="nav fas cib cib-github"></i></a></li>
-					<li><a class="nav disabled" href="#"><span>Website</span><i class="nav fas fa-globe"></i></a></li>
-					<li><a class="nav disabled" href="#"><span>Next Project</span><i class="nav fas fa-chevron-right"></i></a></li>					
-					<!-- <li><a class="nav smooth-scroll" href="#footer"><span>Bottom</span><i class="nav fas fa-chevron-down"></i></a></li> -->
-				</ul>
-			</div>
-			<div class = "floating-nav-trigger"><a class="floating-nav-trigger-style"><i class="fas fa-bars"></i></a></div>
-		</div>
-
+		<script src="assets/js/site-nav.js"></script>
 
 		<!-- Wrapper -->
 		<div id="wrapper" class="divided">
@@ -56,18 +39,18 @@
 
 
 
-			<!-- blank-of-the-day -->
-			<section class="banner style3 orient-right content-align-center image-position-center fullscreen onscroll-image-fade-in" id="blank-of-the-day">
+			<!-- mandarin-tools -->
+			<section class="banner style3 orient-right content-align-center image-position-center fullscreen onscroll-image-fade-in" id="mandarin-tools">
 				<div class="content">
-					<h2 class="header-custom">Blank of The Day</h2>
-					<p><i>Python, Django, Heroku, AWS S3</i></p>
-					<p>Uses the Twitter and Google Custom Search APIs to automatically create posts about specific hashtags</p>
+					<h2 class="header-custom">Mandarin Tools</h2>
+					<p><i>Python, FastAPI, PostgreSQL, SvelteKit, TypeScript, Tailwind CSS</i></p>
+					<p>Paste in Chinese text and find out which words are worth learning, based on what you already know</p>
 					<ul class="actions stacked ul-custom">
-						<li><a href="botd.html" class="button small">Detail Page</a></li>
+						<li><a href="mandarin-tools.html" class="button small">Detail Page</a></li>
 					</ul>
 				</div>
 				<div class="image">
-					<img src="https://i.imgur.com/w3igN5p.png" alt="" />
+					<img src="https://i.imgur.com/cwayERo.jpg" alt="" />
 				</div>
 			</section>
 
@@ -87,8 +70,25 @@
 				</div>
 			</section>
 
+
+			<!-- blank-of-the-day -->
+			<section class="banner style3 orient-right content-align-center image-position-center fullscreen onscroll-image-fade-in" id="blank-of-the-day">
+				<div class="content">
+					<h2 class="header-custom">Blank of The Day</h2>
+					<p><i>Python, Django, Heroku, AWS S3</i></p>
+					<p>Uses the Twitter and Google Custom Search APIs to automatically create posts about specific hashtags</p>
+					<ul class="actions stacked ul-custom">
+						<li><a href="botd.html" class="button small">Detail Page</a></li>
+					</ul>
+				</div>
+				<div class="image">
+					<img src="https://i.imgur.com/w3igN5p.png" alt="" />
+				</div>
+			</section>
+
+
 			<!-- obvius acquisuite -->
-			<section class="banner style3 orient-left content-align-center image-position-center fullscreen onscroll-image-fade-in" id="bats">
+			<section class="banner style3 orient-left content-align-center image-position-center fullscreen onscroll-image-fade-in color6" id="obvius">
 				<div class="content">
 					<h2 class="header-custom">Obvius Acquisuite</h2>
 					<p><i>Python, Web2py, Heroku, Elastic Beanstalk, S3, DynamoDB, Postgres, Selenium</i></p>
@@ -102,20 +102,6 @@
 				</div>
 			</section>
 
-			<!-- mandarin on rails -->
-			<section class="banner style3 orient-left content-align-center image-position-center fullscreen onscroll-image-fade-in color6" id="mosaic-maker">
-				<div class="content">
-					<h2 class="header-custom">Mandarin on Rails</h2>
-					<p><i>Ruby, Ruby on Rails, Google Cloud Services</i></p>
-					<p>Segment simplified Chinese text to facilitate the creation of flashcards</p>
-					<ul class="actions stacked ul-custom">
-						<li><a href="mandarin-on-rails.html" class="button small">Detail Page</a></li>
-					</ul>
-				</div>
-				<div class="image">
-					<img src="https://i.imgur.com/cwayERo.jpg" alt="" />
-				</div>
-			</section>
 
 			<!-- three-muses-glass -->
 			<section class="banner style3 orient-right content-align-center image-position-center fullscreen onscroll-image-fade-in" id="three-muses-glass">

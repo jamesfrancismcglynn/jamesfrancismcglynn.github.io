@@ -2,7 +2,7 @@ personal/
 personal
 templates
 templates/
-images
-images/
+images/*
+!images/mandarintools/
 video
 video/
